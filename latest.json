@@ -1,6 +1,6 @@
 {
-  "version": "2.4.22",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.22.dmg",
+  "version": "2.4.23",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.23.dmg",
   "date": "2026-12-10",
-  "notes": "Plein \u00e9cran : suppression de la bande noire en haut de la fen\u00eatre"
+  "notes": "Plein \u00e9cran : barre du haut sur fond clair (fin de la bande noire)"
 }
