@@ -1,6 +1,6 @@
 {
-  "version": "2.4.31",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.31.dmg",
+  "version": "2.4.32",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.32.dmg",
   "date": "2026-12-11",
-  "notes": "\u00c9cran d'activation : signature \u00ab D\u00e9velopp\u00e9 par \u00bb avec le logo"
+  "notes": "R\u00e9glages \u203a Licence (jours restants, renouvellement) ; blocage automatique \u00e0 l'\u00e9ch\u00e9ance, veille arr\u00eat\u00e9e"
 }
