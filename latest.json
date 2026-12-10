@@ -1,6 +1,6 @@
 {
-  "version": "2.4.20",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.20.dmg",
+  "version": "2.4.21",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.21.dmg",
   "date": "2026-12-10",
-  "notes": "Nouvelle liste des avis fa\u00e7on Outlook : panneau unique arrondi, pastilles \u00e0 initiales, aper\u00e7u du texte, non lus en vert"
+  "notes": "Barre de liste fa\u00e7on Outlook : titre de la section + menu Filtrer (Tous, Non lus, Ouverts, Favoris, Sonatrach, Naftal, groupement par p\u00e9riode)"
 }
