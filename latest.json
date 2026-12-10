@@ -1,6 +1,6 @@
 {
-  "version": "2.4.21",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.21.dmg",
+  "version": "2.4.22",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.22.dmg",
   "date": "2026-12-10",
-  "notes": "Barre de liste fa\u00e7on Outlook : titre de la section + menu Filtrer (Tous, Non lus, Ouverts, Favoris, Sonatrach, Naftal, groupement par p\u00e9riode)"
+  "notes": "Plein \u00e9cran : suppression de la bande noire en haut de la fen\u00eatre"
 }
