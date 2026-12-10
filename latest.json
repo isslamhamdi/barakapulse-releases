@@ -1,6 +1,6 @@
 {
-  "version": "2.4.18",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.18.dmg",
+  "version": "2.4.19",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.19.dmg",
   "date": "2026-12-10",
-  "notes": "Correctif : la veille fonctionne de nouveau quel que soit le Python install\u00e9 sur le Mac (certificats HTTPS)"
+  "notes": "Nouveau style : boutons, filtres et menu lat\u00e9ral en forme de pilule"
 }
