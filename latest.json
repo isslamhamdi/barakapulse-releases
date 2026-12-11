@@ -1,12 +1,12 @@
 {
-  "version": "2.4.67",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.67.dmg",
+  "version": "2.4.68",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.68.dmg",
   "date": "2026-12-11",
-  "notes": "Tableau de bord : noms complets dans la veille concurrentielle, infobulles \u00ab nombre d'avis \u00bb aussi sur Windows, m\u00eame agencement Mac et Windows quand le panneau est \u00e9troit.",
+  "notes": "Tableau de bord : infobulle \u00ab nombre d'avis \u00bb au survol sur Mac, heure de synchronisation corrig\u00e9e, histogramme plus net sur Windows.",
   "windows": {
-    "version": "2.4.67",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.67/BarakaPulse-Windows-v2.4.67.zip",
-    "sha256": "ebae31df5d38100d1f692632178a3cc836e73058abf7101686b1209ab0718308",
-    "notes": "Tableau de bord : noms complets dans la veille concurrentielle, infobulles \u00ab nombre d'avis \u00bb aussi sur Windows, m\u00eame agencement Mac et Windows quand le panneau est \u00e9troit."
+    "version": "2.4.68",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.68/BarakaPulse-Windows-v2.4.68.zip",
+    "sha256": "5f654f517138a661275e2ef1606c51416460dc626a02c1564d55c7f01d819c5b",
+    "notes": "Tableau de bord : infobulle \u00ab nombre d'avis \u00bb au survol sur Mac, heure de synchronisation corrig\u00e9e, histogramme plus net sur Windows."
   }
 }
