@@ -1,12 +1,12 @@
 {
-  "version": "2.4.52",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.52.dmg",
+  "version": "2.4.53",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.53.dmg",
   "date": "2026-12-11",
-  "notes": "Windows : fen\u00eatre \u00ab \u00c0 propos de BarakaPulse \u00bb identique au Mac. Mac et Windows : fen\u00eatre \u00c0 propos \u00e9pur\u00e9e.",
+  "notes": "Mac et Windows : mentions de copyright pass\u00e9es \u00e0 2027.",
   "windows": {
-    "version": "2.4.52",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.52/BarakaPulse-Windows-v2.4.52.zip",
-    "sha256": "be4d01b8606bea0eedfa63ea7139e3b9fd7f800ea47a4ebc58148775976f1cfd",
-    "notes": "Windows : fen\u00eatre \u00ab \u00c0 propos de BarakaPulse \u00bb identique au Mac. Mac et Windows : fen\u00eatre \u00c0 propos \u00e9pur\u00e9e."
+    "version": "2.4.53",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.53/BarakaPulse-Windows-v2.4.53.zip",
+    "sha256": "cb6d0b0262ad9e9966faff9a9b542f59efe0a0ff5a4cb7a73f5466b603fe8505",
+    "notes": "Mac et Windows : mentions de copyright pass\u00e9es \u00e0 2027."
   }
 }
