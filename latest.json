@@ -1,12 +1,12 @@
 {
-  "version": "2.4.40",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.40.dmg",
+  "version": "2.4.41",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.41.dmg",
   "date": "2026-12-11",
-  "notes": "Windows : BarakaPulse devient une vraie application Windows (BarakaPulse.exe), sans fen\u00eatre Edge. Barre de menus BarakaPulse, Fichier, \u00c9dition, Pr\u00e9sentation, Fen\u00eatre, Aide.",
+  "notes": "Windows : fiche d'avis identique au Mac (actions rapides, T\u00e9l\u00e9charger l'avis, Retrait Cahier des Charges, Fiche GO / NO-GO PDF, Pourquoi cet avis est remont\u00e9, attribution, scan, calculateur de caution et lettre bancaire).",
   "windows": {
-    "version": "2.4.40",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.40/BarakaPulse-Windows-v2.4.40.zip",
-    "sha256": "8075cc5fdf50607ac39df0c8ace1f1cb80da19af54bba63407953f331cb0f15d",
-    "notes": "Windows : BarakaPulse devient une vraie application Windows (BarakaPulse.exe), sans fen\u00eatre Edge. Barre de menus BarakaPulse, Fichier, \u00c9dition, Pr\u00e9sentation, Fen\u00eatre, Aide."
+    "version": "2.4.41",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.41/BarakaPulse-Windows-v2.4.41.zip",
+    "sha256": "b3b7a5434a5ef637562ed86d1dbc69380278de3ee43afdfd55dd8a7d4b3acf5a",
+    "notes": "Windows : fiche d'avis identique au Mac (actions rapides, T\u00e9l\u00e9charger l'avis, Retrait Cahier des Charges, Fiche GO / NO-GO PDF, Pourquoi cet avis est remont\u00e9, attribution, scan, calculateur de caution et lettre bancaire)."
   }
 }
