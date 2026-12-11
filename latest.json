@@ -1,12 +1,12 @@
 {
-  "version": "2.4.65",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.65.dmg",
+  "version": "2.4.66",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.66.dmg",
   "date": "2026-12-11",
-  "notes": "Mac et Windows : Centre d'aide \u2014 titre, \u00e9tapes et astuce toujours \u00e0 la m\u00eame place d'une page \u00e0 l'autre.",
+  "notes": "Mac et Windows : nouveau Tableau de bord \u2014 chiffres cl\u00e9s, r\u00e9partition par donneur d'ordre, \u00e9tat de la veille avec activit\u00e9 hebdomadaire, prochaines \u00e9ch\u00e9ances, veille concurrentielle et derni\u00e8res opportunit\u00e9s, dans un style plus clair.",
   "windows": {
-    "version": "2.4.65",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.65/BarakaPulse-Windows-v2.4.65.zip",
-    "sha256": "d62ee1144b0a9241f26c0fb4aaa62d6a09b3bcb7966367c9a3f17e3a37ea425f",
-    "notes": "Mac et Windows : Centre d'aide \u2014 titre, \u00e9tapes et astuce toujours \u00e0 la m\u00eame place d'une page \u00e0 l'autre."
+    "version": "2.4.66",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.66/BarakaPulse-Windows-v2.4.66.zip",
+    "sha256": "9dd209baba80be790e4624bbe0d47edd885d6957962ecce31787e0070411b708",
+    "notes": "Mac et Windows : nouveau Tableau de bord \u2014 chiffres cl\u00e9s, r\u00e9partition par donneur d'ordre, \u00e9tat de la veille avec activit\u00e9 hebdomadaire, prochaines \u00e9ch\u00e9ances, veille concurrentielle et derni\u00e8res opportunit\u00e9s, dans un style plus clair."
   }
 }
