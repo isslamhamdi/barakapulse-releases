@@ -1,12 +1,12 @@
 {
-  "version": "2.4.43",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.43.dmg",
+  "version": "2.4.44",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.44.dmg",
   "date": "2026-12-11",
-  "notes": "Windows : les PDF (T\u00e9l\u00e9charger l'avis, Fiche GO / NO-GO, lettre de caution\u2026) se g\u00e9n\u00e8rent correctement ; nouvel \u00e9cran de d\u00e9marrage professionnel (sans bordure, barre de progression), la fen\u00eatre s'ouvre une fois pr\u00eate.",
+  "notes": "Windows : aper\u00e7u du contenu des documents (PDF, images, Excel, CSV, Word, texte) comme sur Mac ; cartes de chargement anim\u00e9es \u00e0 l'ouverture.",
   "windows": {
-    "version": "2.4.43",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.43/BarakaPulse-Windows-v2.4.43.zip",
-    "sha256": "8ee9b7010b6e431b92ca73b2fd909c4868d068f67a7776342a94615794ec5c2e",
-    "notes": "Windows : les PDF (T\u00e9l\u00e9charger l'avis, Fiche GO / NO-GO, lettre de caution\u2026) se g\u00e9n\u00e8rent correctement ; nouvel \u00e9cran de d\u00e9marrage professionnel (sans bordure, barre de progression), la fen\u00eatre s'ouvre une fois pr\u00eate."
+    "version": "2.4.44",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.44/BarakaPulse-Windows-v2.4.44.zip",
+    "sha256": "aab83bdf8976a3b5909f1bc5a8ff53f640a9d51671c8894a52a86f970bb8c698",
+    "notes": "Windows : aper\u00e7u du contenu des documents (PDF, images, Excel, CSV, Word, texte) comme sur Mac ; cartes de chargement anim\u00e9es \u00e0 l'ouverture."
   }
 }
