@@ -1,12 +1,12 @@
 {
-  "version": "2.4.44",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.44.dmg",
+  "version": "2.4.45",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.45.dmg",
   "date": "2026-12-11",
-  "notes": "Windows : aper\u00e7u du contenu des documents (PDF, images, Excel, CSV, Word, texte) comme sur Mac ; cartes de chargement anim\u00e9es \u00e0 l'ouverture.",
+  "notes": "Windows : la fen\u00eatre s'ouvre en grand ; nouveau Centre d'aide ; \u00ab Tout marquer comme lu \u00bb (menu filtre, menu \u00c9dition, Ctrl+Maj+L).",
   "windows": {
-    "version": "2.4.44",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.44/BarakaPulse-Windows-v2.4.44.zip",
-    "sha256": "aab83bdf8976a3b5909f1bc5a8ff53f640a9d51671c8894a52a86f970bb8c698",
-    "notes": "Windows : aper\u00e7u du contenu des documents (PDF, images, Excel, CSV, Word, texte) comme sur Mac ; cartes de chargement anim\u00e9es \u00e0 l'ouverture."
+    "version": "2.4.45",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.45/BarakaPulse-Windows-v2.4.45.zip",
+    "sha256": "987c476e1bab7c06207647a1ae9ba3c9980392b843e317ac00729c924781d677",
+    "notes": "Windows : la fen\u00eatre s'ouvre en grand ; nouveau Centre d'aide ; \u00ab Tout marquer comme lu \u00bb (menu filtre, menu \u00c9dition, Ctrl+Maj+L)."
   }
 }
