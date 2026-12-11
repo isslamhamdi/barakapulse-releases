@@ -1,12 +1,12 @@
 {
-  "version": "2.4.58",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.58.dmg",
+  "version": "2.4.59",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.59.dmg",
   "date": "2026-12-11",
-  "notes": "Mac et Windows : quand une mise \u00e0 jour est publi\u00e9e, la fen\u00eatre surgit d'elle-m\u00eame \u00e0 l'\u00e9cran, m\u00eame si BarakaPulse est derri\u00e8re d'autres fen\u00eatres ou r\u00e9duit.",
+  "notes": "Mac et Windows : Centre d'aide avec les vraies ic\u00f4nes des boutons dans chaque \u00e9tape, et la signature \u00ab D\u00e9velopp\u00e9 par \u00bb sous la version.",
   "windows": {
-    "version": "2.4.58",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.58/BarakaPulse-Windows-v2.4.58.zip",
-    "sha256": "8a930b64e5502c80ca1e091bedd5560aa744573907be91f54b27e32cf31f1c9a",
-    "notes": "Mac et Windows : quand une mise \u00e0 jour est publi\u00e9e, la fen\u00eatre surgit d'elle-m\u00eame \u00e0 l'\u00e9cran, m\u00eame si BarakaPulse est derri\u00e8re d'autres fen\u00eatres ou r\u00e9duit."
+    "version": "2.4.59",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.59/BarakaPulse-Windows-v2.4.59.zip",
+    "sha256": "13ae2f99da8df756c420cc7a196cfb749f0bc1324182f71e67f985099cfb5980",
+    "notes": "Mac et Windows : Centre d'aide avec les vraies ic\u00f4nes des boutons dans chaque \u00e9tape, et la signature \u00ab D\u00e9velopp\u00e9 par \u00bb sous la version."
   }
 }
