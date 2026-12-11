@@ -1,12 +1,12 @@
 {
-  "version": "2.4.55",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.55.dmg",
+  "version": "2.4.56",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.56.dmg",
   "date": "2026-12-11",
-  "notes": "Mac et Windows : aucune mise \u00e0 jour possible avec une licence coup\u00e9e ou expir\u00e9e.",
+  "notes": "Mac et Windows : la fen\u00eatre de mise \u00e0 jour appara\u00eet d'elle-m\u00eame d\u00e8s qu'une nouvelle version est publi\u00e9e, m\u00eame si l'app reste ouverte.",
   "windows": {
-    "version": "2.4.55",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.55/BarakaPulse-Windows-v2.4.55.zip",
-    "sha256": "5e483411f57b63e7f94b380fab807f39d82aec43ddf9461f6b117052de7f5827",
-    "notes": "Mac et Windows : aucune mise \u00e0 jour possible avec une licence coup\u00e9e ou expir\u00e9e."
+    "version": "2.4.56",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.56/BarakaPulse-Windows-v2.4.56.zip",
+    "sha256": "577501aa1f232195c29b788c688130783da234e324a4d9420786ed35806ed787",
+    "notes": "Mac et Windows : la fen\u00eatre de mise \u00e0 jour appara\u00eet d'elle-m\u00eame d\u00e8s qu'une nouvelle version est publi\u00e9e, m\u00eame si l'app reste ouverte."
   }
 }
