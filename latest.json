@@ -1,12 +1,12 @@
 {
-  "version": "2.4.41",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.41.dmg",
+  "version": "2.4.42",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.42.dmg",
   "date": "2026-12-11",
-  "notes": "Windows : fiche d'avis identique au Mac (actions rapides, T\u00e9l\u00e9charger l'avis, Retrait Cahier des Charges, Fiche GO / NO-GO PDF, Pourquoi cet avis est remont\u00e9, attribution, scan, calculateur de caution et lettre bancaire).",
+  "notes": "Windows : correction \u00ab Erreur lors de la g\u00e9n\u00e9ration du PDF \u00bb quand le dossier Documents est partag\u00e9 ou synchronis\u00e9 (Parallels, r\u00e9seau, OneDrive).",
   "windows": {
-    "version": "2.4.41",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.41/BarakaPulse-Windows-v2.4.41.zip",
-    "sha256": "b3b7a5434a5ef637562ed86d1dbc69380278de3ee43afdfd55dd8a7d4b3acf5a",
-    "notes": "Windows : fiche d'avis identique au Mac (actions rapides, T\u00e9l\u00e9charger l'avis, Retrait Cahier des Charges, Fiche GO / NO-GO PDF, Pourquoi cet avis est remont\u00e9, attribution, scan, calculateur de caution et lettre bancaire)."
+    "version": "2.4.42",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.42/BarakaPulse-Windows-v2.4.42.zip",
+    "sha256": "4dc0c7a0f2ccf1335e6ca477798f26fa39a2bcddca35e762cad2857a0fa5411a",
+    "notes": "Windows : correction \u00ab Erreur lors de la g\u00e9n\u00e9ration du PDF \u00bb quand le dossier Documents est partag\u00e9 ou synchronis\u00e9 (Parallels, r\u00e9seau, OneDrive)."
   }
 }
