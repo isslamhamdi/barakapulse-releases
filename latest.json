@@ -1,12 +1,12 @@
 {
-  "version": "2.4.46",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.46.dmg",
+  "version": "2.4.47",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.47.dmg",
   "date": "2026-12-11",
-  "notes": "Windows : bouton \u00ab Tout lu \u00bb en haut de la liste des avis.",
+  "notes": "Windows : plus aucune bo\u00eete de dialogue du navigateur \u2014 confirmations dans le style BarakaPulse.",
   "windows": {
-    "version": "2.4.46",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.46/BarakaPulse-Windows-v2.4.46.zip",
-    "sha256": "9003bba66fea8523fcea4e0a6dec088ab48e5ffce588462c3a5850ac8adc98c2",
-    "notes": "Windows : bouton \u00ab Tout lu \u00bb en haut de la liste des avis."
+    "version": "2.4.47",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.47/BarakaPulse-Windows-v2.4.47.zip",
+    "sha256": "f245aefdca02dd3f814025f0509a7111ab8cd00c0180dc981377d0bb68eff4af",
+    "notes": "Windows : plus aucune bo\u00eete de dialogue du navigateur \u2014 confirmations dans le style BarakaPulse."
   }
 }
