@@ -1,12 +1,12 @@
 {
-  "version": "2.4.64",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.64.dmg",
+  "version": "2.4.65",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.65.dmg",
   "date": "2026-12-11",
-  "notes": "Mac et Windows : astuces de l'aide enti\u00e8rement en orange, ampoule centr\u00e9e sur le texte.",
+  "notes": "Mac et Windows : Centre d'aide \u2014 titre, \u00e9tapes et astuce toujours \u00e0 la m\u00eame place d'une page \u00e0 l'autre.",
   "windows": {
-    "version": "2.4.64",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.64/BarakaPulse-Windows-v2.4.64.zip",
-    "sha256": "d893c1b9ad98959d6c6ae0f2878c7780713cf8d8bb91c32486578a3c5f8c801d",
-    "notes": "Mac et Windows : astuces de l'aide enti\u00e8rement en orange, ampoule centr\u00e9e sur le texte."
+    "version": "2.4.65",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.65/BarakaPulse-Windows-v2.4.65.zip",
+    "sha256": "d62ee1144b0a9241f26c0fb4aaa62d6a09b3bcb7966367c9a3f17e3a37ea425f",
+    "notes": "Mac et Windows : Centre d'aide \u2014 titre, \u00e9tapes et astuce toujours \u00e0 la m\u00eame place d'une page \u00e0 l'autre."
   }
 }
