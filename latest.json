@@ -1,12 +1,12 @@
 {
-  "version": "2.4.68",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.68.dmg",
+  "version": "2.4.69",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.69.dmg",
   "date": "2026-12-11",
-  "notes": "Tableau de bord : infobulle \u00ab nombre d'avis \u00bb au survol sur Mac, heure de synchronisation corrig\u00e9e, histogramme plus net sur Windows.",
+  "notes": "Tableau de bord : mise en page fixe et identique sur Mac et Windows, qui ne bouge plus quand on agrandit ou r\u00e9duit la fen\u00eatre.",
   "windows": {
-    "version": "2.4.68",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.68/BarakaPulse-Windows-v2.4.68.zip",
-    "sha256": "5f654f517138a661275e2ef1606c51416460dc626a02c1564d55c7f01d819c5b",
-    "notes": "Tableau de bord : infobulle \u00ab nombre d'avis \u00bb au survol sur Mac, heure de synchronisation corrig\u00e9e, histogramme plus net sur Windows."
+    "version": "2.4.69",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.69/BarakaPulse-Windows-v2.4.69.zip",
+    "sha256": "00f974f4ca905fab276f656adacc8bc9f8f5fc1ca3b87a627206a7138493b60d",
+    "notes": "Tableau de bord : mise en page fixe et identique sur Mac et Windows, qui ne bouge plus quand on agrandit ou r\u00e9duit la fen\u00eatre."
   }
 }
