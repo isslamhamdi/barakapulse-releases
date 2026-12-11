@@ -1,12 +1,12 @@
 {
-  "version": "2.4.35",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.35.dmg",
+  "version": "2.4.36",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.36.dmg",
   "date": "2026-12-11",
-  "notes": "Windows : interface aux mesures exactes du Mac et mises \u00e0 jour depuis l'application.",
+  "notes": "Windows identique au Mac : ic\u00f4nes en couleur, Documents & fichiers, Turbo, Synth\u00e8se Hebdo PDF et export Excel.",
   "windows": {
-    "version": "2.4.35",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.35/BarakaPulse-Windows-v2.4.35.zip",
-    "sha256": "6eb3b85a5b0a8d436f7f9bb90e4c3217f104672fea3b2d4a5b7735441ff35731",
-    "notes": "Windows : interface aux mesures exactes du Mac et mises \u00e0 jour depuis l'application."
+    "version": "2.4.36",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.36/BarakaPulse-Windows-v2.4.36.zip",
+    "sha256": "f2e02a13d5f54cb11b9dda7ca684884eb2d376435c299c49c2261b583cc4ef6c",
+    "notes": "Windows identique au Mac : ic\u00f4nes en couleur, Documents & fichiers, Turbo, Synth\u00e8se Hebdo PDF et export Excel."
   }
 }
