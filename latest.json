@@ -1,12 +1,12 @@
 {
-  "version": "2.4.71",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.71.dmg",
+  "version": "2.4.72",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.72.dmg",
   "date": "2026-12-11",
-  "notes": "Windows : la fen\u00eatre ne peut plus devenir plus petite que l'interface (m\u00eame taille minimale que sur Mac) \u2014 plus rien n'est coup\u00e9 quand on la r\u00e9duit.",
+  "notes": "Tableau de bord : \u00c9tat de la veille \u00e0 c\u00f4t\u00e9 des donneurs d'ordre ; Windows : l'interface se met \u00e0 l'\u00e9chelle au lieu d'\u00eatre coup\u00e9e en petite fen\u00eatre, fiche sans d\u00e9bordement ; Aide : fl\u00e8ches du clavier pour changer de rubrique, textes revus.",
   "windows": {
-    "version": "2.4.71",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.71/BarakaPulse-Windows-v2.4.71.zip",
-    "sha256": "1e7533c3a928d9f474f75724e68be85f4bc59046a83c41ff33ce2a6e11c51b83",
-    "notes": "Windows : la fen\u00eatre ne peut plus devenir plus petite que l'interface (m\u00eame taille minimale que sur Mac) \u2014 plus rien n'est coup\u00e9 quand on la r\u00e9duit."
+    "version": "2.4.72",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.72/BarakaPulse-Windows-v2.4.72.zip",
+    "sha256": "2dfe74c468a90e73b1f23a6c15cadf05a464af2e6987b3228ca156f865447a82",
+    "notes": "Tableau de bord : \u00c9tat de la veille \u00e0 c\u00f4t\u00e9 des donneurs d'ordre ; Windows : l'interface se met \u00e0 l'\u00e9chelle au lieu d'\u00eatre coup\u00e9e en petite fen\u00eatre, fiche sans d\u00e9bordement ; Aide : fl\u00e8ches du clavier pour changer de rubrique, textes revus."
   }
 }
