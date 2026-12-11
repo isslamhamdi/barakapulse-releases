@@ -1,12 +1,12 @@
 {
-  "version": "2.4.37",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.37.dmg",
+  "version": "2.4.38",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.38.dmg",
   "date": "2026-12-11",
-  "notes": "Windows : R\u00e9glages identiques au Mac (Dossier administratif, D\u00e9cret 15-247, Marges & Transport, \u00c9quipe commerciale, Apparence, Connexions, Vitesse, Notifications, Sauvegarde) et Fiche Soumissionnaire PDF.",
+  "notes": "Windows : fen\u00eatre BarakaPulse ind\u00e9pendante d'Edge dans la barre des t\u00e2ches, clic droit sur les avis (avis + scan PDF, fiche commerciale, rappel -48h, partager, classer), Dossiers, Veilles enregistr\u00e9es, Aide, son des notifications.",
   "windows": {
-    "version": "2.4.37",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.37/BarakaPulse-Windows-v2.4.37.zip",
-    "sha256": "82ffbb24ee1b9a25b8c215e21d4888083f0191cccfea4b15871de8a353239661",
-    "notes": "Windows : R\u00e9glages identiques au Mac (Dossier administratif, D\u00e9cret 15-247, Marges & Transport, \u00c9quipe commerciale, Apparence, Connexions, Vitesse, Notifications, Sauvegarde) et Fiche Soumissionnaire PDF."
+    "version": "2.4.38",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.38/BarakaPulse-Windows-v2.4.38.zip",
+    "sha256": "ee3dcab985faa967d1840e0298c79c2308d8e0007322d2da9a636e6a2aae3b51",
+    "notes": "Windows : fen\u00eatre BarakaPulse ind\u00e9pendante d'Edge dans la barre des t\u00e2ches, clic droit sur les avis (avis + scan PDF, fiche commerciale, rappel -48h, partager, classer), Dossiers, Veilles enregistr\u00e9es, Aide, son des notifications."
   }
 }
