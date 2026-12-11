@@ -1,12 +1,12 @@
 {
-  "version": "2.4.59",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.59.dmg",
+  "version": "2.4.60",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.60.dmg",
   "date": "2026-12-11",
-  "notes": "Mac et Windows : Centre d'aide avec les vraies ic\u00f4nes des boutons dans chaque \u00e9tape, et la signature \u00ab D\u00e9velopp\u00e9 par \u00bb sous la version.",
+  "notes": "Mac et Windows : dans le Centre d'aide, Pr\u00e9c\u00e9dent / Suivant restent fix\u00e9s en bas, toujours au m\u00eame endroit.",
   "windows": {
-    "version": "2.4.59",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.59/BarakaPulse-Windows-v2.4.59.zip",
-    "sha256": "13ae2f99da8df756c420cc7a196cfb749f0bc1324182f71e67f985099cfb5980",
-    "notes": "Mac et Windows : Centre d'aide avec les vraies ic\u00f4nes des boutons dans chaque \u00e9tape, et la signature \u00ab D\u00e9velopp\u00e9 par \u00bb sous la version."
+    "version": "2.4.60",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.60/BarakaPulse-Windows-v2.4.60.zip",
+    "sha256": "023e9b8ca52679e66f463905472946697cf8db699ed02b813e3a5d48be2434e5",
+    "notes": "Mac et Windows : dans le Centre d'aide, Pr\u00e9c\u00e9dent / Suivant restent fix\u00e9s en bas, toujours au m\u00eame endroit."
   }
 }
