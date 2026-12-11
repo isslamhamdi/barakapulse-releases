@@ -1,12 +1,12 @@
 {
-  "version": "2.4.72",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.72.dmg",
+  "version": "2.4.73",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.73.dmg",
   "date": "2026-12-11",
-  "notes": "Tableau de bord : \u00c9tat de la veille \u00e0 c\u00f4t\u00e9 des donneurs d'ordre ; Windows : l'interface se met \u00e0 l'\u00e9chelle au lieu d'\u00eatre coup\u00e9e en petite fen\u00eatre, fiche sans d\u00e9bordement ; Aide : fl\u00e8ches du clavier pour changer de rubrique, textes revus.",
+  "notes": "Am\u00e9liorations et corrections",
   "windows": {
-    "version": "2.4.72",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.72/BarakaPulse-Windows-v2.4.72.zip",
-    "sha256": "2dfe74c468a90e73b1f23a6c15cadf05a464af2e6987b3228ca156f865447a82",
-    "notes": "Tableau de bord : \u00c9tat de la veille \u00e0 c\u00f4t\u00e9 des donneurs d'ordre ; Windows : l'interface se met \u00e0 l'\u00e9chelle au lieu d'\u00eatre coup\u00e9e en petite fen\u00eatre, fiche sans d\u00e9bordement ; Aide : fl\u00e8ches du clavier pour changer de rubrique, textes revus."
+    "version": "2.4.73",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.73/BarakaPulse-Windows-v2.4.73.zip",
+    "sha256": "644c29c0de0894a8ba3e5441af9b87852b8c55d232e0afbf269c523a0c23d614",
+    "notes": "Am\u00e9liorations et corrections"
   }
 }
