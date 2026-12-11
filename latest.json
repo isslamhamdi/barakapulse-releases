@@ -1,12 +1,12 @@
 {
-  "version": "2.4.54",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.54.dmg",
+  "version": "2.4.55",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.55.dmg",
   "date": "2026-12-11",
-  "notes": "Mac et Windows : une licence coup\u00e9e bloque BarakaPulse en 2 minutes maximum.",
+  "notes": "Mac et Windows : aucune mise \u00e0 jour possible avec une licence coup\u00e9e ou expir\u00e9e.",
   "windows": {
-    "version": "2.4.54",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.54/BarakaPulse-Windows-v2.4.54.zip",
-    "sha256": "c67ff6bf610de891a543caf76664d204eb02ecf09193bfe057d5c94ddc22a28e",
-    "notes": "Mac et Windows : une licence coup\u00e9e bloque BarakaPulse en 2 minutes maximum."
+    "version": "2.4.55",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.55/BarakaPulse-Windows-v2.4.55.zip",
+    "sha256": "5e483411f57b63e7f94b380fab807f39d82aec43ddf9461f6b117052de7f5827",
+    "notes": "Mac et Windows : aucune mise \u00e0 jour possible avec une licence coup\u00e9e ou expir\u00e9e."
   }
 }
