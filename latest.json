@@ -1,12 +1,12 @@
 {
-  "version": "2.4.56",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.56.dmg",
+  "version": "2.4.57",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.57.dmg",
   "date": "2026-12-11",
-  "notes": "Mac et Windows : la fen\u00eatre de mise \u00e0 jour appara\u00eet d'elle-m\u00eame d\u00e8s qu'une nouvelle version est publi\u00e9e, m\u00eame si l'app reste ouverte.",
+  "notes": "Mac et Windows : Centre d'aide repens\u00e9 (sujets, recherche, \u00e9tapes pas \u00e0 pas) ; listes vides avec l'ic\u00f4ne de chaque section (favoris, archiv\u00e9s, corbeille, dossiers).",
   "windows": {
-    "version": "2.4.56",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.56/BarakaPulse-Windows-v2.4.56.zip",
-    "sha256": "577501aa1f232195c29b788c688130783da234e324a4d9420786ed35806ed787",
-    "notes": "Mac et Windows : la fen\u00eatre de mise \u00e0 jour appara\u00eet d'elle-m\u00eame d\u00e8s qu'une nouvelle version est publi\u00e9e, m\u00eame si l'app reste ouverte."
+    "version": "2.4.57",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.57/BarakaPulse-Windows-v2.4.57.zip",
+    "sha256": "f134df213601396577b798b433f63c528e0340c5a9acc04a3d1fa892280a2d0e",
+    "notes": "Mac et Windows : Centre d'aide repens\u00e9 (sujets, recherche, \u00e9tapes pas \u00e0 pas) ; listes vides avec l'ic\u00f4ne de chaque section (favoris, archiv\u00e9s, corbeille, dossiers)."
   }
 }
