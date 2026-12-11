@@ -1,12 +1,12 @@
 {
-  "version": "2.4.36",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.36.dmg",
+  "version": "2.4.37",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.37.dmg",
   "date": "2026-12-11",
-  "notes": "Windows identique au Mac : ic\u00f4nes en couleur, Documents & fichiers, Turbo, Synth\u00e8se Hebdo PDF et export Excel.",
+  "notes": "Windows : R\u00e9glages identiques au Mac (Dossier administratif, D\u00e9cret 15-247, Marges & Transport, \u00c9quipe commerciale, Apparence, Connexions, Vitesse, Notifications, Sauvegarde) et Fiche Soumissionnaire PDF.",
   "windows": {
-    "version": "2.4.36",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.36/BarakaPulse-Windows-v2.4.36.zip",
-    "sha256": "f2e02a13d5f54cb11b9dda7ca684884eb2d376435c299c49c2261b583cc4ef6c",
-    "notes": "Windows identique au Mac : ic\u00f4nes en couleur, Documents & fichiers, Turbo, Synth\u00e8se Hebdo PDF et export Excel."
+    "version": "2.4.37",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.37/BarakaPulse-Windows-v2.4.37.zip",
+    "sha256": "82ffbb24ee1b9a25b8c215e21d4888083f0191cccfea4b15871de8a353239661",
+    "notes": "Windows : R\u00e9glages identiques au Mac (Dossier administratif, D\u00e9cret 15-247, Marges & Transport, \u00c9quipe commerciale, Apparence, Connexions, Vitesse, Notifications, Sauvegarde) et Fiche Soumissionnaire PDF."
   }
 }
