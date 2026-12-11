@@ -1,12 +1,12 @@
 {
-  "version": "2.4.50",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.50.dmg",
+  "version": "2.4.51",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.51.dmg",
   "date": "2026-12-11",
-  "notes": "Windows : ic\u00f4ne sceau identique au Mac (pleine et arrondie).",
+  "notes": "Mac : nouveau Centre d'aide. Windows : navigation \u2191 \u2193 entre les avis et les documents, th\u00e8mes Image (banni\u00e8re) et transparence Windows 11, glisser un document vers un email ou un dossier.",
   "windows": {
-    "version": "2.4.50",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.50/BarakaPulse-Windows-v2.4.50.zip",
-    "sha256": "78c7bb04de6dee5614e29e27f8223e8af8afa4b828e5a9c0413a2064feb010ed",
-    "notes": "Windows : ic\u00f4ne sceau identique au Mac (pleine et arrondie)."
+    "version": "2.4.51",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.51/BarakaPulse-Windows-v2.4.51.zip",
+    "sha256": "08f6709df13ecfb5505ac576bbf14b459b20eea4b3f40d759b088979c8107224",
+    "notes": "Mac : nouveau Centre d'aide. Windows : navigation \u2191 \u2193 entre les avis et les documents, th\u00e8mes Image (banni\u00e8re) et transparence Windows 11, glisser un document vers un email ou un dossier."
   }
 }
