@@ -1,12 +1,12 @@
 {
-  "version": "2.4.62",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.62.dmg",
+  "version": "2.4.63",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.63.dmg",
   "date": "2026-12-11",
-  "notes": "Mac et Windows : page Licence \u2014 bloc \u00ab Renouvellement \u00bb avec la date de fin et le bouton Demander le renouvellement.",
+  "notes": "Mac et Windows : fiche d'un avis \u2014 bloc \u00ab Correspondance \u00bb avec l'extrait de l'annonce o\u00f9 figure le mot-cl\u00e9, surlign\u00e9.",
   "windows": {
-    "version": "2.4.62",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.62/BarakaPulse-Windows-v2.4.62.zip",
-    "sha256": "a00576dd156acce05aaa07d2bda92526cc305af5b1696a3888c3807f40b1ca4b",
-    "notes": "Mac et Windows : page Licence \u2014 bloc \u00ab Renouvellement \u00bb avec la date de fin et le bouton Demander le renouvellement."
+    "version": "2.4.63",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.63/BarakaPulse-Windows-v2.4.63.zip",
+    "sha256": "edb93779895d8e7dd527af8ace7ac95c36654252463772d3502b143b316b6298",
+    "notes": "Mac et Windows : fiche d'un avis \u2014 bloc \u00ab Correspondance \u00bb avec l'extrait de l'annonce o\u00f9 figure le mot-cl\u00e9, surlign\u00e9."
   }
 }
