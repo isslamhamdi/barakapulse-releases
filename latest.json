@@ -1,12 +1,12 @@
 {
-  "version": "2.4.48",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.48.dmg",
+  "version": "2.4.49",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.49.dmg",
   "date": "2026-12-11",
-  "notes": "Mac et Windows : bouton \u00ab Tout lu \u00bb toujours visible en haut de la liste des avis (\u21e7\u2318L / Ctrl+Maj+L).",
+  "notes": "Windows : page \u00c9quipe Commerciale identique au Mac (une carte par personne, ic\u00f4ne par fonction, t\u00e9l\u00e9phone et email cliquables).",
   "windows": {
-    "version": "2.4.48",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.48/BarakaPulse-Windows-v2.4.48.zip",
-    "sha256": "a595ad057307e9d7cad9678ea581ab17181dc6433491ebbff41a9203cc9fe0ca",
-    "notes": "Mac et Windows : bouton \u00ab Tout lu \u00bb toujours visible en haut de la liste des avis (\u21e7\u2318L / Ctrl+Maj+L)."
+    "version": "2.4.49",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.49/BarakaPulse-Windows-v2.4.49.zip",
+    "sha256": "e32feec7355a347a7f16fa371a7b7838c8b3007ebf2e996d04f90e25393afa34",
+    "notes": "Windows : page \u00c9quipe Commerciale identique au Mac (une carte par personne, ic\u00f4ne par fonction, t\u00e9l\u00e9phone et email cliquables)."
   }
 }
