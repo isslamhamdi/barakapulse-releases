@@ -1,12 +1,12 @@
 {
-  "version": "2.4.69",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.69.dmg",
+  "version": "2.4.70",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.70.dmg",
   "date": "2026-12-11",
-  "notes": "Tableau de bord : mise en page fixe et identique sur Mac et Windows, qui ne bouge plus quand on agrandit ou r\u00e9duit la fen\u00eatre.",
+  "notes": "Mac : correction de la fermeture de l'application quand on agrandit ou r\u00e9duit la fen\u00eatre sur le Tableau de bord.",
   "windows": {
-    "version": "2.4.69",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.69/BarakaPulse-Windows-v2.4.69.zip",
-    "sha256": "00f974f4ca905fab276f656adacc8bc9f8f5fc1ca3b87a627206a7138493b60d",
-    "notes": "Tableau de bord : mise en page fixe et identique sur Mac et Windows, qui ne bouge plus quand on agrandit ou r\u00e9duit la fen\u00eatre."
+    "version": "2.4.70",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.70/BarakaPulse-Windows-v2.4.70.zip",
+    "sha256": "7fbc176ca815856d91487385b4bab2242794b5103e39428d303694f4002e2012",
+    "notes": "Mac : correction de la fermeture de l'application quand on agrandit ou r\u00e9duit la fen\u00eatre sur le Tableau de bord."
   }
 }
