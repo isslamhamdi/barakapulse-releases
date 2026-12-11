@@ -1,12 +1,12 @@
 {
-  "version": "2.4.39",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.39.dmg",
+  "version": "2.4.40",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.40.dmg",
   "date": "2026-12-11",
-  "notes": "Windows : les boutons tournent pendant l'op\u00e9ration comme sur Mac (Synchroniser, Rechercher les mises \u00e0 jour, V\u00e9rifier la licence, Relancer le moteur).",
+  "notes": "Windows : BarakaPulse devient une vraie application Windows (BarakaPulse.exe), sans fen\u00eatre Edge. Barre de menus BarakaPulse, Fichier, \u00c9dition, Pr\u00e9sentation, Fen\u00eatre, Aide.",
   "windows": {
-    "version": "2.4.39",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.39/BarakaPulse-Windows-v2.4.39.zip",
-    "sha256": "de65141671a45d91f51a73cd6fef5a21f31be815eefab709022668219d52e519",
-    "notes": "Windows : les boutons tournent pendant l'op\u00e9ration comme sur Mac (Synchroniser, Rechercher les mises \u00e0 jour, V\u00e9rifier la licence, Relancer le moteur)."
+    "version": "2.4.40",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.40/BarakaPulse-Windows-v2.4.40.zip",
+    "sha256": "8075cc5fdf50607ac39df0c8ace1f1cb80da19af54bba63407953f331cb0f15d",
+    "notes": "Windows : BarakaPulse devient une vraie application Windows (BarakaPulse.exe), sans fen\u00eatre Edge. Barre de menus BarakaPulse, Fichier, \u00c9dition, Pr\u00e9sentation, Fen\u00eatre, Aide."
   }
 }
