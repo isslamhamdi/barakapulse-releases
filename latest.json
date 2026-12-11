@@ -1,12 +1,12 @@
 {
-  "version": "2.4.51",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.51.dmg",
+  "version": "2.4.52",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.52.dmg",
   "date": "2026-12-11",
-  "notes": "Mac : nouveau Centre d'aide. Windows : navigation \u2191 \u2193 entre les avis et les documents, th\u00e8mes Image (banni\u00e8re) et transparence Windows 11, glisser un document vers un email ou un dossier.",
+  "notes": "Windows : fen\u00eatre \u00ab \u00c0 propos de BarakaPulse \u00bb identique au Mac. Mac et Windows : fen\u00eatre \u00c0 propos \u00e9pur\u00e9e.",
   "windows": {
-    "version": "2.4.51",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.51/BarakaPulse-Windows-v2.4.51.zip",
-    "sha256": "08f6709df13ecfb5505ac576bbf14b459b20eea4b3f40d759b088979c8107224",
-    "notes": "Mac : nouveau Centre d'aide. Windows : navigation \u2191 \u2193 entre les avis et les documents, th\u00e8mes Image (banni\u00e8re) et transparence Windows 11, glisser un document vers un email ou un dossier."
+    "version": "2.4.52",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.52/BarakaPulse-Windows-v2.4.52.zip",
+    "sha256": "be4d01b8606bea0eedfa63ea7139e3b9fd7f800ea47a4ebc58148775976f1cfd",
+    "notes": "Windows : fen\u00eatre \u00ab \u00c0 propos de BarakaPulse \u00bb identique au Mac. Mac et Windows : fen\u00eatre \u00c0 propos \u00e9pur\u00e9e."
   }
 }
