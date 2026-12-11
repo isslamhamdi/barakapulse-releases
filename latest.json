@@ -1,12 +1,12 @@
 {
-  "version": "2.4.60",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.60.dmg",
+  "version": "2.4.61",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.61.dmg",
   "date": "2026-12-11",
-  "notes": "Mac et Windows : dans le Centre d'aide, Pr\u00e9c\u00e9dent / Suivant restent fix\u00e9s en bas, toujours au m\u00eame endroit.",
+  "notes": "Mac et Windows : \u00ab R\u00e9glages & R\u00e8gles \u00bb devient \u00ab R\u00e9glages \u00bb ; dans l'aide, l'astuce est signal\u00e9e par une ampoule orange.",
   "windows": {
-    "version": "2.4.60",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.60/BarakaPulse-Windows-v2.4.60.zip",
-    "sha256": "023e9b8ca52679e66f463905472946697cf8db699ed02b813e3a5d48be2434e5",
-    "notes": "Mac et Windows : dans le Centre d'aide, Pr\u00e9c\u00e9dent / Suivant restent fix\u00e9s en bas, toujours au m\u00eame endroit."
+    "version": "2.4.61",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.61/BarakaPulse-Windows-v2.4.61.zip",
+    "sha256": "cac6b772f2dd189ae85ce11287784acb99d5b527e57c247ca7d7410407e8bdc0",
+    "notes": "Mac et Windows : \u00ab R\u00e9glages & R\u00e8gles \u00bb devient \u00ab R\u00e9glages \u00bb ; dans l'aide, l'astuce est signal\u00e9e par une ampoule orange."
   }
 }
