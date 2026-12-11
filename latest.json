@@ -1,12 +1,12 @@
 {
-  "version": "2.4.38",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.38.dmg",
+  "version": "2.4.39",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.39.dmg",
   "date": "2026-12-11",
-  "notes": "Windows : fen\u00eatre BarakaPulse ind\u00e9pendante d'Edge dans la barre des t\u00e2ches, clic droit sur les avis (avis + scan PDF, fiche commerciale, rappel -48h, partager, classer), Dossiers, Veilles enregistr\u00e9es, Aide, son des notifications.",
+  "notes": "Windows : les boutons tournent pendant l'op\u00e9ration comme sur Mac (Synchroniser, Rechercher les mises \u00e0 jour, V\u00e9rifier la licence, Relancer le moteur).",
   "windows": {
-    "version": "2.4.38",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.38/BarakaPulse-Windows-v2.4.38.zip",
-    "sha256": "ee3dcab985faa967d1840e0298c79c2308d8e0007322d2da9a636e6a2aae3b51",
-    "notes": "Windows : fen\u00eatre BarakaPulse ind\u00e9pendante d'Edge dans la barre des t\u00e2ches, clic droit sur les avis (avis + scan PDF, fiche commerciale, rappel -48h, partager, classer), Dossiers, Veilles enregistr\u00e9es, Aide, son des notifications."
+    "version": "2.4.39",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.39/BarakaPulse-Windows-v2.4.39.zip",
+    "sha256": "de65141671a45d91f51a73cd6fef5a21f31be815eefab709022668219d52e519",
+    "notes": "Windows : les boutons tournent pendant l'op\u00e9ration comme sur Mac (Synchroniser, Rechercher les mises \u00e0 jour, V\u00e9rifier la licence, Relancer le moteur)."
   }
 }
