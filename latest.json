@@ -1,12 +1,12 @@
 {
-  "version": "2.4.81",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.81.dmg",
+  "version": "2.4.82",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.4.82.dmg",
   "date": "2026-12-11",
   "notes": "Am\u00e9liorations et corrections",
   "windows": {
-    "version": "2.4.81",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.81/BarakaPulse-Windows-v2.4.81.zip",
-    "sha256": "f1c6b9d50b226157ccda23d67fd1b5dadaab772309ac7fb2512a5c6879342db7",
+    "version": "2.4.82",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.4.82/BarakaPulse-Windows-v2.4.82.zip",
+    "sha256": "a0e9935abeb893b2fe6a4de7a116379f1458f0a3f860b85e5c67fdd5bb83fa94",
     "notes": "Am\u00e9liorations et corrections"
   }
 }
