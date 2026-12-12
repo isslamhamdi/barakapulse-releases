@@ -51,26 +51,17 @@
 
 Conçue pour les équipes commerciales et les décideurs, elle transforme un flux dispersé d'avis publics en un **tableau de bord décisionnel** clair : ce qui est ouvert, ce qui est urgent, ce qui mérite une réponse.
 
-> Éditée par **SARL Pétro Baraka** — Zone Industrielle, Biskra, Algérie.
-> Une **version Windows** est disponible pour les équipes Pétro Baraka, sur demande.
+Disponible sur **macOS et Windows**.
 
 ---
 
-## 🖼️ Aperçu
-
-<!--
-  CAPTURES D'ÉCRAN — à ajouter pour un rendu encore plus pro :
-  1. Déposer les images dans le dossier  assets/  du dépôt
-     (ex. assets/apercu-tableau-de-bord.png, assets/apercu-fiche-avis.png)
-  2. Décommenter le bloc ci-dessous.
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/isslamhamdi/barakapulse-releases/main/assets/apercu-tableau-de-bord.png" alt="Tableau de bord BarakaPulse" width="860" />
-  <br/><sub>Tableau de bord décisionnel — avis ouverts, urgents et à traiter.</sub>
-</div>
--->
 
-> _Captures d'écran disponibles sur demande, ou lors d'une démonstration._
+<img src="https://raw.githubusercontent.com/isslamhamdi/barakapulse-releases/main/assets/apercu-tableau-de-bord.png" alt="Tableau de bord BarakaPulse" width="880" />
+
+<sub>Tableau de bord décisionnel — avis ouverts, urgents et à traiter, d'un coup d'œil.</sub>
+
+</div>
 
 ---
 
@@ -155,8 +146,8 @@ Un besoin, une question, un renouvellement ?
 
 | | |
 |---|---|
+| 👤 **Créateur** | [Isslam HAMDI](https://www.linkedin.com/in/isslamhamdi/) |
 | ✉️ **Email** | [hamdi.isslam@petrobaraka.com](mailto:hamdi.isslam@petrobaraka.com) |
-| 🏢 **Éditeur** | SARL Pétro Baraka — Zone Industrielle, Biskra, Algérie |
 | ⏱️ **Délai de réponse** | sous 1 à 2 jours ouvrés |
 
 ---
@@ -197,7 +188,7 @@ Ce dépôt sert **exclusivement** à la distribution publique et aux mises à jo
 </picture>
 
 ### Conçu & développé par **Isslam HAMDI**
-*Responsable artistique — SARL Pétro Baraka*
+*Créateur de BarakaPulse*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-isslamhamdi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isslamhamdi/)
 [![GitHub](https://img.shields.io/badge/GitHub-isslamhamdi-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/isslamhamdi)
