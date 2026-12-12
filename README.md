@@ -57,9 +57,9 @@ Disponible sur **macOS et Windows**.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/isslamhamdi/barakapulse-releases/main/assets/apercu-tableau-de-bord.png" alt="Aperçu de BarakaPulse — tableau de bord, veille, fiche d'avis et suivi de soumission" width="900" />
+<img src="https://raw.githubusercontent.com/isslamhamdi/barakapulse-releases/main/assets/apercu-tableau-de-bord.png" alt="BarakaPulse sur macOS et Windows" width="920" />
 
-<sub>De l'avis détecté à la décision : tableau de bord, veille en continu, caution &amp; GO/NO-GO, suivi de soumission.</sub>
+<sub>La même veille stratégique, native sur <b>macOS</b> et sur <b>Windows</b> — un tableau de bord décisionnel clair.</sub>
 
 </div>
 
