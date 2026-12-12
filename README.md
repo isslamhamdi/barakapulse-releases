@@ -6,7 +6,7 @@
 
 ### Veille stratégique des marchés publics algériens
 
-*L'intelligence économique de la commande publique, en continu, sur votre Mac.*
+*L'intelligence économique de la commande publique, en continu — sur macOS et Windows.*
 
 <br/>
 
@@ -15,7 +15,7 @@
 [![macOS](https://img.shields.io/badge/macOS-12%2B%20·%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white&labelColor=0D1117)](#-installation)
 [![Windows](https://img.shields.io/badge/Windows-10%2F11%20·%20sur%20demande-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=0D1117)](mailto:hamdi.isslam@petrobaraka.com)
 
-![Swift](https://img.shields.io/badge/SwiftUI%20+%20AppKit-FA7343?style=flat-square&logo=swift&logoColor=white)
+![Multiplateforme](https://img.shields.io/badge/natif-macOS%20%26%20Windows-2E8B57?style=flat-square)
 ![100% natif](https://img.shields.io/badge/100%25-natif-2E8B57?style=flat-square)
 ![Mises à jour auto](https://img.shields.io/badge/mises%20à%20jour-automatiques-2E8B57?style=flat-square)
 [![Téléchargements](https://img.shields.io/github/downloads/isslamhamdi/barakapulse-releases/total?style=flat-square&label=téléchargements&color=2E8B57)](https://github.com/isslamhamdi/barakapulse-releases/releases)
@@ -92,11 +92,19 @@ Conçue pour les équipes commerciales et les décideurs, elle transforme un flu
 
 ## 💾 Installation
 
+### macOS
+
 1. **[Télécharger `BarakaPulse.dmg`](https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse.dmg)**
 2. Ouvrir l'image disque, puis **glisser** l'application dans le dossier `Applications`.
 3. Au premier lancement : clic droit sur l'app → **Ouvrir**.
 
 > **Configuration requise :** macOS 12 (Monterey) ou ultérieur · Mac Apple Silicon.
+
+### Windows
+
+Un installateur **signé** (Windows 10 / 11) est fourni par l'éditeur aux équipes autorisées.
+
+> Pour obtenir la version Windows : **[hamdi.isslam@petrobaraka.com](mailto:hamdi.isslam@petrobaraka.com)**
 
 ---
 
@@ -134,7 +142,7 @@ Lorsqu'une version est disponible, la mise à jour se fait **en un clic** : tél
 
 ## 🛠️ Sous le capot
 
-- **Interface** — 100 % native, **SwiftUI + AppKit** sur macOS (aucun framework web).
+- **Interface** — native sur chaque plateforme : **SwiftUI + AppKit** sur macOS, hôte **WebView2** dédié sur Windows.
 - **Moteur de veille** — service local léger, synchronisation automatique.
 - **Stockage** — base locale **SQLite**, conservée **uniquement sur votre machine** ; la clé d'accès est chiffrée et liée à l'appareil.
 - **Distribution** — ce dépôt **public** héberge uniquement l'installeur `.dmg` et le manifeste de version `latest.json`. *Le code source reste privé.*
