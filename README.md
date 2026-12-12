@@ -195,7 +195,7 @@ Ce dépôt sert **exclusivement** à la distribution publique et aux mises à jo
 
 <br/>
 
-<sub>© 2026 SARL Pétro Baraka · Biskra, Algérie. Tous droits réservés.</sub><br/>
+<sub>© 2027 SARL Pétro Baraka · Biskra, Algérie. Tous droits réservés.</sub><br/>
 <sub>BarakaPulse et ses données sont protégés. Toute reproduction ou distribution non autorisée est interdite.</sub>
 
 <br/>
