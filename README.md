@@ -12,7 +12,8 @@
 
 [![Dernière version](https://img.shields.io/github/v/release/isslamhamdi/barakapulse-releases?label=version&style=for-the-badge&color=2E8B57&labelColor=0D1117)](https://github.com/isslamhamdi/barakapulse-releases/releases/latest)
 [![Télécharger](https://img.shields.io/badge/t%C3%A9l%C3%A9charger-.dmg-2E8B57?style=for-the-badge&logo=apple&logoColor=white&labelColor=0D1117)](https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse.dmg)
-[![Plateforme](https://img.shields.io/badge/macOS-12%2B%20·%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white&labelColor=0D1117)](#-installation)
+[![macOS](https://img.shields.io/badge/macOS-12%2B%20·%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white&labelColor=0D1117)](#-installation)
+[![Windows](https://img.shields.io/badge/Windows-10%2F11%20·%20sur%20demande-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=0D1117)](mailto:hamdi.isslam@petrobaraka.com)
 
 ![Swift](https://img.shields.io/badge/SwiftUI%20+%20AppKit-FA7343?style=flat-square&logo=swift&logoColor=white)
 ![100% natif](https://img.shields.io/badge/100%25-natif-2E8B57?style=flat-square)
