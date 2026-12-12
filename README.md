@@ -57,9 +57,9 @@ Disponible sur **macOS et Windows**.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/isslamhamdi/barakapulse-releases/main/assets/apercu-tableau-de-bord.png" alt="Tableau de bord BarakaPulse" width="880" />
+<img src="https://raw.githubusercontent.com/isslamhamdi/barakapulse-releases/main/assets/apercu-tableau-de-bord.png" alt="Aperçu de BarakaPulse — tableau de bord, veille, fiche d'avis et suivi de soumission" width="900" />
 
-<sub>Tableau de bord décisionnel — avis ouverts, urgents et à traiter, d'un coup d'œil.</sub>
+<sub>De l'avis détecté à la décision : tableau de bord, veille en continu, caution &amp; GO/NO-GO, suivi de soumission.</sub>
 
 </div>
 
