@@ -30,4 +30,4 @@ Toutes les versions notables de **BarakaPulse** sont listées ici, de la plus r�
 
 ---
 
-<sub>© 2026 SARL Pétro Baraka · Biskra, Algérie.</sub>
+<sub>© 2027 SARL Pétro Baraka · Biskra, Algérie.</sub>
