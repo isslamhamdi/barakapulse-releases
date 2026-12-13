@@ -1,12 +1,12 @@
 {
-  "version": "2.5.0",
-  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.5.0.dmg",
-  "date": "2026-12-12",
-  "notes": "Version stable",
+  "version": "2.5.1",
+  "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/latest/download/BarakaPulse-v2.5.1.dmg",
+  "date": "2026-12-13",
+  "notes": "Testez la connexion de votre veille en 1 clic, sauvegardez et restaurez vos donn\u00e9es, et recevez un rappel automatique \u00e0 J-7, J-3 et J-1 avant chaque date limite. Mise \u00e0 jour automatique \u2014 identique sur Mac et Windows.",
   "windows": {
-    "version": "2.5.0",
-    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.5.0/BarakaPulse-Windows-v2.5.0.zip",
-    "sha256": "81eb7cf59a9aea24effb4b92d01d22058e991799f2e79184e564646216329102",
-    "notes": "Version stable"
+    "version": "2.5.1",
+    "url": "https://github.com/isslamhamdi/barakapulse-releases/releases/download/v2.5.1/BarakaPulse-Windows-v2.5.1.zip",
+    "sha256": "f6ef6f3a2fe379e1b490eec344ae59e43ccde8ab37dc187626b0e7a00ad26ce2",
+    "notes": "Testez la connexion de votre veille en 1 clic, sauvegardez et restaurez vos donn\u00e9es, et recevez un rappel automatique \u00e0 J-7, J-3 et J-1 avant chaque date limite. Mise \u00e0 jour automatique \u2014 identique sur Mac et Windows."
   }
 }
